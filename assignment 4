@@ -1,0 +1,52 @@
+Assignment 4 – GitHub and Version Control
+
+Aim
+
+To understand Git and GitHub and learn how to manage programming projects using version control.
+
+Git Commands
+
+1. Initialize Git
+
+git init
+
+2. Check repository status
+
+git status
+
+3. Add files
+
+git add .
+
+4. Commit changes
+
+git commit -m "Initial commit"
+
+5. Connect GitHub repository
+
+git remote add origin YOUR_REPOSITORY_URL
+
+6. Push changes
+
+git push -u origin main
+
+7. Create a new branch
+
+git branch feature
+
+8. Switch branch
+
+git switch feature
+
+9. Merge branches
+
+git switch main
+git merge feature
+
+10. View commit history
+
+git log
+
+Conclusion
+
+Git and GitHub help programmers track changes, maintain project versions, collaborate with others and manage source code efficiently.
